@@ -48,7 +48,7 @@ p.section-sub{margin:0 2px 16px;color:#aebdd0;line-height:1.5}
 .old{color:#8fa0b3;text-decoration:line-through;font-size:1.05rem}
 .price-note{margin:0;color:#9fb2c8;font-size:.92rem}
 .buttons{display:grid;gap:10px;margin-top:16px}
-.btn{display:block;text-align:center;text-decoration:none;font-weight:900;border-radius:14px;padding:16px 14px;font-size:1.08rem}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;font-weight:900;border-radius:14px;padding:16px 14px;font-size:1.08rem;font-family:inherit;cursor:pointer}
 .btn-buy{color:#fff;background:linear-gradient(180deg,#d8232a,#a31219);border:1px solid #ff5a5f;box-shadow:0 10px 24px rgba(216,35,42,.3)}
 .btn-know{color:#eaf1fb;background:#0d1729;border:1.5px solid #3c5a8a}
 .btn:active{transform:scale(.99)}
@@ -57,7 +57,22 @@ p.section-sub{margin:0 2px 16px;color:#aebdd0;line-height:1.5}
 .how ol{margin:0;padding-left:22px;line-height:1.7;color:#d7dee9;font-size:1.02rem}
 footer{margin-top:32px;text-align:center;color:#8fa0b3;font-size:.94rem;line-height:1.7}
 footer a{color:#e8c873;text-decoration:none;font-weight:700}
-@media(min-width:560px){.buttons{grid-template-columns:1.15fr 1fr}h1{font-size:2.5rem}}
+.modal-backdrop{position:fixed;inset:0;background:rgba(3,6,12,.82);display:none;align-items:flex-end;justify-content:center;z-index:50;padding:0}
+.modal-backdrop.open{display:flex}
+.modal{background:linear-gradient(180deg,#18263f,#0f192b);border:1px solid #35507c;border-radius:24px 24px 0 0;max-width:620px;width:100%;max-height:92vh;overflow:auto;padding:22px 20px 26px;box-shadow:0 -18px 50px rgba(0,0,0,.6)}
+.modal-head{display:flex;gap:16px;align-items:center}
+.modal-head img,.modal-head .pet-icon{width:76px;height:76px;border-radius:18px;flex:none;object-fit:cover;border:1px solid #2a3a55}
+.modal h2{margin:0 34px 4px 0;font-size:1.4rem;line-height:1.2;color:#fff}
+.modal .price{font-size:1.5rem}
+.close{position:sticky;float:right;top:0;width:40px;height:40px;border-radius:50%;border:1px solid #3c5a8a;background:#0d1729;color:#fff;font-size:1.15rem;cursor:pointer}
+.modal h3{margin:20px 0 8px;font-size:1.08rem;color:#e8c873}
+.modal ul,.modal ol{margin:0;padding-left:22px;line-height:1.65;color:#dbe6f4;font-size:1.02rem}
+.sample{background:#0d1729;border:1px solid #27406b;border-radius:16px;padding:14px 16px}
+.locked{list-style:none;padding-left:2px}
+.locked li{opacity:.92}
+.unlock{margin:18px 0 0;background:#2a1608;border:1px solid #e8c873;color:#ffe9b0;border-radius:14px;padding:13px 15px;font-weight:800;line-height:1.45;text-align:center}
+.modal .btn-buy{margin-top:16px}
+@media(min-width:560px){.buttons{grid-template-columns:1.15fr 1fr}h1{font-size:2.5rem}.modal-backdrop{align-items:center;padding:18px}.modal{border-radius:24px}}
 </style>
 </head>
 <body>
@@ -73,7 +88,7 @@ footer a{color:#e8c873;text-decoration:none;font-weight:700}
 </header>
 
 <h2 class="section">Escolha seu aplicativo</h2>
-<p class="section-sub">Toque em <strong>Comprar na Eduzz</strong> para garantir o seu, ou em <strong>Conhecer o aplicativo</strong> para ver o guia antes.</p>
+<p class="section-sub">Toque em <strong>Comprar na Eduzz</strong> para garantir o seu, ou em <strong>Ver degustação</strong> para espiar o índice e uma amostra do guia.</p>
 <div class="grid">
 
 <article class="card featured" id="pacote">
@@ -85,7 +100,7 @@ footer a{color:#e8c873;text-decoration:none;font-weight:700}
 <p class="price-note">Economize comprando o pacote completo.</p>
 <div class="buttons">
 <a class="btn btn-buy" href="https://chk.eduzz.com/R9JXKX280X">🛒 Comprar na Eduzz</a>
-<a class="btn btn-know" href="https://almeidaenfop-source.github.io/instrutor-almeida/">👀 Conhecer o aplicativo</a>
+<button type="button" class="btn btn-know" data-preview="pacote">👀 Ver degustação</button>
 </div>
 </article>
 
@@ -95,7 +110,7 @@ footer a{color:#e8c873;text-decoration:none;font-weight:700}
 <div class="price-row"><span class="price">R$ 9,90</span></div>
 <div class="buttons">
 <a class="btn btn-buy" href="https://chk.eduzz.com/R9JXKJ8P0X">🛒 Comprar na Eduzz</a>
-<a class="btn btn-know" href="https://almeidaenfop-source.github.io/guia-aph-combate/">👀 Conhecer o aplicativo</a>
+<button type="button" class="btn btn-know" data-preview="aph">👀 Ver degustação</button>
 </div>
 </article>
 
@@ -105,7 +120,7 @@ footer a{color:#e8c873;text-decoration:none;font-weight:700}
 <div class="price-row"><span class="price">R$ 9,90</span></div>
 <div class="buttons">
 <a class="btn btn-buy" href="https://chk.eduzz.com/l5gq4dly">🛒 Comprar na Eduzz</a>
-<a class="btn btn-know" href="https://almeidaenfop-source.github.io/guia-stop-the-bleed/">👀 Conhecer o aplicativo</a>
+<button type="button" class="btn btn-know" data-preview="stb">👀 Ver degustação</button>
 </div>
 </article>
 
@@ -115,7 +130,7 @@ footer a{color:#e8c873;text-decoration:none;font-weight:700}
 <div class="price-row"><span class="price">R$ 9,90</span></div>
 <div class="buttons">
 <a class="btn btn-buy" href="https://chk.eduzz.com/E0DKQKGY91">🛒 Comprar na Eduzz</a>
-<a class="btn btn-know" href="https://almeidaenfop-source.github.io/guia-emergencia-radiologica/">👀 Conhecer o aplicativo</a>
+<button type="button" class="btn btn-know" data-preview="radio">👀 Ver degustação</button>
 </div>
 </article>
 
@@ -126,7 +141,7 @@ footer a{color:#e8c873;text-decoration:none;font-weight:700}
 <div class="price-row"><span class="price">R$ 9,90</span></div>
 <div class="buttons">
 <a class="btn btn-buy" href="https://chk.eduzz.com/KW8Z8ZXR01">🛒 Comprar na Eduzz</a>
-<a class="btn btn-know" href="https://almeidaenfop-source.github.io/guia-primeiros-socorros-pets/">👀 Conhecer o aplicativo</a>
+<button type="button" class="btn btn-know" data-preview="pets">👀 Ver degustação</button>
 </div>
 </article>
 </div>
@@ -147,5 +162,38 @@ Suporte: <a href="mailto:almeidaenfop@gmail.com">almeidaenfop@gmail.com</a><br>
 Conteúdo educacional — não substitui treinamento nem protocolo institucional.
 </footer>
 </div>
+
+<div class="modal-backdrop" id="previewBackdrop" role="dialog" aria-modal="true" aria-labelledby="previewTitle">
+<div class="modal">
+<button type="button" class="close" id="previewClose" aria-label="Fechar degustação">✕</button>
+<div class="modal-head"><span id="previewIcon"></span><div><h2 id="previewTitle"></h2><span class="price" id="previewPrice"></span></div></div>
+<h3>📋 O que o guia contém</h3>
+<ul id="previewIndex"></ul>
+<h3>👀 Amostra — primeiros passos</h3>
+<div class="sample"><ol id="previewSample"></ol></div>
+<h3>🔒 Conteúdo completo</h3>
+<ul class="locked" id="previewLocked"></ul>
+<p class="unlock">🔒 Conteúdo completo liberado após a compra na Eduzz</p>
+<a class="btn btn-buy" id="previewBuy" href="#">🛒 Comprar na Eduzz</a>
+</div>
+</div>
+
+<script>
+const previews={
+ pacote:{title:"Pacote Instrutor Almeida",price:"R$ 25,00",icon:'<img src="icon-512.png" alt="Brasão Instrutor Almeida">',buy:"https://chk.eduzz.com/R9JXKX280X",index:["Guia de APH de Combate (TCCC / MARCH)","Stop the Bleed para Leigos (ABC do sangramento)","Guia de Emergência Radiológica"],sample:["Abra o aplicativo do tema da emergência.","Use o modo operacional para ir direto ao passo a passo.","Consulte as tabelas e checklists durante o atendimento."],locked:["Os 3 aplicativos completos","Todos os procedimentos passo a passo","Tabelas, quiz e modo operacional"]},
+ aph:{title:"Guia de APH de Combate",price:"R$ 9,90",icon:'<img src="icon-camo.png" alt="Ícone do Guia de APH de Combate">',buy:"https://chk.eduzz.com/R9JXKJ8P0X",index:["Fases do atendimento TCCC","Algoritmo MARCH","Procedimentos de trauma","Consulta rápida de bolso"],sample:["Garanta a segurança da cena antes de abordar.","Identifique a ameaça imediata à vida.","Siga a sequência MARCH do guia, na ordem."],locked:["MARCH completo, letra por letra","Procedimentos detalhados","Checklists operacionais"]},
+ stb:{title:"Stop the Bleed para Leigos",price:"R$ 9,90",icon:'<img src="icon-red.png" alt="Ícone do Stop the Bleed para Leigos">',buy:"https://chk.eduzz.com/l5gq4dly",index:["ABC do controle de hemorragia","Pressão direta","Preenchimento de feridas","Torniquete","Quiz de fixação"],sample:["Chame ajuda e peça para ligarem para a emergência.","Localize de onde vem o sangramento.","Inicie o ABC do guia sem perder tempo."],locked:["Passo a passo de cada técnica","Modo operacional guiado","Quiz completo"]},
+ radio:{title:"Guia de Emergência Radiológica",price:"R$ 9,90",icon:'<img src="icon-yellow.png" alt="Ícone do Guia de Emergência Radiológica">',buy:"https://chk.eduzz.com/E0DKQKGY91",index:["Fase educacional","Fase operacional","Vítima radioacidentada","Tabelas interativas"],sample:["Reconheça o cenário e proteja a equipe.","Separe contaminação de irradiação.","Siga o fluxo operacional do guia."],locked:["Fluxo operacional completo","Tabelas interativas","Condutas por tipo de exposição"]},
+ pets:{title:"Guia de Primeiros Socorros para Pets",price:"R$ 9,90",icon:'<div class="pet-icon" aria-hidden="true">🐾</div>',buy:"https://chk.eduzz.com/KW8Z8ZXR01",index:["Engasgo e RCP","Hemorragia e fraturas","Intoxicação e queimaduras","Convulsão, picadas e hipotermia","Kits de emergência e referências"],sample:["Mantenha a calma e garanta a sua segurança.","Observe respiração e consciência do pet.","Prepare o transporte ao veterinário enquanto age."],locked:["Manobras completas de cada emergência","Abas Operacional, Educacional, Kits e Referências","Checklists para cães e gatos"]}
+};
+const backdrop=document.getElementById('previewBackdrop');
+function fillList(id,items){document.getElementById(id).innerHTML=items.map(i=>'<li>'+i+'</li>').join('')}
+function openPreview(key){const p=previews[key];if(!p)return;document.getElementById('previewTitle').textContent=p.title;document.getElementById('previewPrice').textContent=p.price;document.getElementById('previewIcon').innerHTML=p.icon;document.getElementById('previewBuy').href=p.buy;fillList('previewIndex',p.index);fillList('previewSample',p.sample);fillList('previewLocked',p.locked.map(i=>'🔒 '+i));backdrop.classList.add('open');document.body.style.overflow='hidden'}
+function closePreview(){backdrop.classList.remove('open');document.body.style.overflow=''}
+document.querySelectorAll('[data-preview]').forEach(b=>b.addEventListener('click',()=>openPreview(b.dataset.preview)));
+document.getElementById('previewClose').addEventListener('click',closePreview);
+backdrop.addEventListener('click',e=>{if(e.target===backdrop)closePreview()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePreview()});
+</script>
 </body>
 </html>
