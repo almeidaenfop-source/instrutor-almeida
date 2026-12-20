@@ -1,188 +1,26 @@
-<!doctype html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Loja Instrutor Almeida — Aplicativos de Primeiros Socorros</title>
-<meta name="description" content="Aplicativos de primeiros socorros do Instrutor Almeida: APH de Combate, Stop the Bleed, Emergência Radiológica e Primeiros Socorros para Pets. Compra segura pela Eduzz.">
-<meta name="theme-color" content="#0b0f14">
-<meta property="og:title" content="Loja Instrutor Almeida">
-<meta property="og:description" content="Aplicativos de primeiros socorros para profissionais, leigos e tutores de pets.">
-<meta property="og:image" content="https://almeidaenfop-source.github.io/instrutor-almeida/icon-512.png">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon-192.png">
-<link rel="apple-touch-icon" href="icon-180.png">
-<style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 50% -80px,#1d2f4d 0,#0b1220 55%,#070b12 100%);color:#f2ead8;min-height:100vh;padding:28px 16px 40px}
-.wrap{max-width:620px;margin:0 auto}
-header{text-align:center;padding:6px 4px 4px}
-img.crest{width:128px;height:128px;border-radius:28px;box-shadow:0 14px 40px rgba(0,0,0,.6);border:1px solid #2a3a55}
-.eyebrow{margin:16px 0 6px;letter-spacing:.22em;font-size:.78rem;font-weight:800;color:#e8c873;text-transform:uppercase}
-h1{margin:0;font-size:2.15rem;line-height:1.1;color:#fff}
-.lead{margin:12px auto 0;max-width:520px;font-size:1.12rem;line-height:1.55;color:#d7dee9}
-.lead strong{color:#e8c873}
-.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px 0 4px}
-.chip{font-size:.86rem;font-weight:700;color:#cfe0f5;background:#12203a;border:1px solid #27406b;border-radius:999px;padding:7px 12px}
-.cta{display:block;margin:20px auto 6px;max-width:520px;text-align:center;text-decoration:none;font-size:1.18rem;font-weight:900;color:#fff;background:linear-gradient(180deg,#d8232a,#a31219);border:1px solid #ff5a5f;border-radius:16px;padding:17px 18px;box-shadow:0 12px 30px rgba(216,35,42,.35)}
-.cta:active{transform:scale(.99)}
-.secure{margin:10px 0 0;font-size:.92rem;color:#9fb2c8}
-h2.section{margin:34px 2px 6px;font-size:1.45rem;color:#fff}
-p.section-sub{margin:0 2px 16px;color:#aebdd0;line-height:1.5}
-.grid{display:grid;gap:16px}
-.card{position:relative;background:linear-gradient(180deg,#16233a,#101a2c);border:1px solid #2a3a55;border-radius:22px;padding:20px;box-shadow:0 12px 32px rgba(0,0,0,.35)}
-.card.featured{border:2px solid #e8c873;background:linear-gradient(180deg,#1d2a44,#121c30);box-shadow:0 16px 40px rgba(232,200,115,.14)}
-.card.new{border-color:#2e7d5b}
-.badge{position:absolute;top:-13px;right:16px;font-size:.78rem;font-weight:900;letter-spacing:.06em;color:#14100a;background:#e8c873;border-radius:999px;padding:6px 12px;box-shadow:0 6px 16px rgba(0,0,0,.4)}
-.badge.novo{color:#fff;background:#1d9d68}
-.card-top{display:flex;gap:16px;align-items:center}
-.card-top img,.pet-icon{width:82px;height:82px;border-radius:20px;flex:none;object-fit:cover;border:1px solid #2a3a55}
-.pet-icon{display:flex;align-items:center;justify-content:center;font-size:44px;background:#1f2a3a}
-.card h3{margin:0 0 6px;font-size:1.32rem;line-height:1.2;color:#fff}
-.tag{display:inline-block;font-size:.8rem;font-weight:800;color:#0b0f14;background:#e8c873;border-radius:999px;padding:4px 10px}
-.card p.desc{margin:14px 0 0;font-size:1.04rem;line-height:1.55;color:#c9d2de}
-.includes{margin:12px 0 0;padding:0;list-style:none;color:#dbe6f4;line-height:1.65;font-size:1rem}
-.price-row{display:flex;align-items:baseline;gap:10px;margin:16px 0 4px}
-.price{font-size:2rem;font-weight:900;color:#fff}
-.old{color:#8fa0b3;text-decoration:line-through;font-size:1.05rem}
-.price-note{margin:0;color:#9fb2c8;font-size:.92rem}
-.buttons{display:grid;gap:10px;margin-top:16px}
-.btn{display:block;width:100%;text-align:center;text-decoration:none;font-weight:900;border-radius:14px;padding:16px 14px;font-size:1.08rem;font-family:inherit;cursor:pointer}
-.btn-buy{color:#fff;background:linear-gradient(180deg,#d8232a,#a31219);border:1px solid #ff5a5f;box-shadow:0 10px 24px rgba(216,35,42,.3)}
-.btn-know{color:#eaf1fb;background:#0d1729;border:1.5px solid #3c5a8a}
-.btn:active{transform:scale(.99)}
-.how{margin-top:30px;background:#101a2c;border:1px solid #2a3a55;border-radius:22px;padding:20px}
-.how h2{margin:0 0 12px;font-size:1.3rem;color:#fff}
-.how ol{margin:0;padding-left:22px;line-height:1.7;color:#d7dee9;font-size:1.02rem}
-footer{margin-top:32px;text-align:center;color:#8fa0b3;font-size:.94rem;line-height:1.7}
-footer a{color:#e8c873;text-decoration:none;font-weight:700}
-.modal-backdrop{position:fixed;inset:0;background:rgba(3,6,12,.82);display:none;align-items:flex-end;justify-content:center;z-index:50;padding:0}
-.modal-backdrop.open{display:flex}
-.modal{background:linear-gradient(180deg,#18263f,#0f192b);border:1px solid #35507c;border-radius:24px 24px 0 0;max-width:620px;width:100%;max-height:92vh;overflow:auto;padding:22px 20px 26px;box-shadow:0 -18px 50px rgba(0,0,0,.6)}
-.modal-head{display:flex;gap:16px;align-items:center}
-.modal-head img,.modal-head .pet-icon{width:76px;height:76px;border-radius:18px;flex:none;object-fit:cover;border:1px solid #2a3a55}
-.modal h2{margin:0 34px 4px 0;font-size:1.4rem;line-height:1.2;color:#fff}
-.modal .price{font-size:1.5rem}
-.close{position:sticky;float:right;top:0;width:40px;height:40px;border-radius:50%;border:1px solid #3c5a8a;background:#0d1729;color:#fff;font-size:1.15rem;cursor:pointer}
-.modal h3{margin:20px 0 8px;font-size:1.08rem;color:#e8c873}
-.modal ul,.modal ol{margin:0;padding-left:22px;line-height:1.65;color:#dbe6f4;font-size:1.02rem}
-.sample{background:#0d1729;border:1px solid #27406b;border-radius:16px;padding:14px 16px}
-.locked{list-style:none;padding-left:2px}
-.locked li{opacity:.92}
-.unlock{margin:18px 0 0;background:#2a1608;border:1px solid #e8c873;color:#ffe9b0;border-radius:14px;padding:13px 15px;font-weight:800;line-height:1.45;text-align:center}
-.modal .btn-buy{margin-top:16px}
-@media(min-width:560px){.buttons{grid-template-columns:1.15fr 1fr}h1{font-size:2.5rem}.modal-backdrop{align-items:center;padding:18px}.modal{border-radius:24px}}
-</style>
-</head>
-<body>
-<div class="wrap">
-<header>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aplicativos — Instrutor Almeida</title><meta name="theme-color" content="#0b0f14"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="manifest.webmanifest"><style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b0f14;color:#f2ead8;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:32px 18px}
+img.crest{width:132px;height:132px;border-radius:28px;box-shadow:0 10px 34px rgba(0,0,0,.55)}
+h1{margin:18px 0 4px;font-size:1.7rem;color:#e8c873;text-align:center}
+p.sub{margin:0 0 28px;color:#cbbf9f;text-align:center}
+.grid{width:100%;max-width:560px;display:grid;gap:14px}
+a.card{display:flex;gap:16px;align-items:center;text-decoration:none;color:inherit;background:#151c26;border:1px solid #2a3648;border-radius:18px;padding:18px 20px}
+a.card:active,a.card:hover{border-color:#e8c873}
+a.card h2{margin:0 0 6px;font-size:1.15rem;color:#fff}
+a.card p{margin:0;color:#c9d2de;line-height:1.45}
+.tag{display:inline-block;margin-top:10px;font-size:.8rem;color:#0b0f14;background:#e8c873;border-radius:999px;padding:3px 10px;font-weight:700}
+footer{margin-top:30px;color:#8fa0b3;font-size:.9rem;text-align:center;line-height:1.6}
+footer a{color:#e8c873}
+a.card img{width:76px;height:76px;border-radius:18px;flex:none}
+</style></head><body>
 <img class="crest" src="icon-512.png" alt="Brasão Instrutor Almeida">
-<p class="eyebrow">Loja oficial</p>
 <h1>Instrutor Almeida</h1>
-<p class="lead">Aplicativos de <strong>primeiros socorros</strong> para profissionais de saúde, leigos e tutores de pets — consulta rápida, direto no celular, quando cada minuto conta.</p>
-<div class="chips"><span class="chip">📱 Funciona no celular</span><span class="chip">⚡ Acesso imediato</span><span class="chip">🔒 Compra segura pela Eduzz</span></div>
-<a class="cta" href="#pacote">🛒 Monte seu trio — escolha 3 — R$ 25,00</a>
-<p class="secure">Pagamento processado com segurança pela Eduzz.</p>
-</header>
-
-<h2 class="section">Escolha seu aplicativo</h2>
-<p class="section-sub">Toque em <strong>Comprar na Eduzz</strong> para garantir o seu, ou em <strong>Ver degustação</strong> para espiar o índice e uma amostra do guia.</p>
+<p class="sub">Aplicativos educacionais de APH e saúde operacional.<br>Toque em um aplicativo para abrir. Adicione à tela inicial para usar como app.</p>
 <div class="grid">
-
-<article class="card featured" id="pacote"><span class="badge">⭐ MONTE SEU TRIO</span><div class="card-top"><img src="icon-512.png" alt="Brasão Instrutor Almeida"><div><h3>Monte seu trio</h3><span class="tag">Escolha 3 aplicativos</span></div></div><p class="desc">Escolha <strong>3 dos 8 aplicativos de R&#36; 9,90</strong> abaixo e pague <strong>R&#36; 25,00</strong> no trio. <strong>O Guia de Primeiros Socorros para Pets (R&#36; 19,90) não faz parte do trio</strong> e é vendido separadamente.</p><ul class="includes" id="trioLista"><li><label><input type="checkbox" name="trio" value="Guia de APH de Combate"> Guia de APH de Combate — R&#36; 9,90</label></li><li><label><input type="checkbox" name="trio" value="Stop the Bleed para Leigos"> Stop the Bleed para Leigos — R&#36; 9,90</label></li><li><label><input type="checkbox" name="trio" value="Guia de Radiológica"> Guia de Radiológica — R&#36; 9,90</label></li><li><label><input type="checkbox" name="trio" value="Guia NR-35 Trabalho em Altura"> Guia NR-35 Trabalho em Altura — R&#36; 9,90</label></li><li><label><input type="checkbox" name="trio" value="Guia NR-37 Plataformas de Petróleo"> Guia NR-37 Plataformas de Petróleo — R&#36; 9,90</label></li><li><label><input type="checkbox" name="trio" value="Lei Lucas Pais e Professores"> Lei Lucas Pais e Professores — R&#36; 9,90</label></li><li><label><input type="checkbox" name="trio" value="Manual do Cuidador de Idosos"> Manual do Cuidador de Idosos — R&#36; 9,90</label></li><li><label><input type="checkbox" name="trio" value="Guia de Diluição de Medicamentos para Enfermagem"> Guia de Diluição de Medicamentos para Enfermagem — R&#36; 9,90</label></li></ul><div class="price-row"><span class="price">R&#36; 25,00</span><span class="old">R&#36; 29,70</span></div><p class="price-note" id="trioCount"><strong>0/3 escolhidos</strong> — selecione 3 aplicativos para liberar a compra.</p><p class="price-note" id="trioResumo" hidden></p><div class="buttons"><a class="btn btn-buy" id="trioBuy" href="https://chk.eduzz.com/4i4wkqrh" style="opacity:.45;pointer-events:none" aria-disabled="true">🛒 Comprar trio na Eduzz</a></div><p class="price-note" id="trioInstrucao" hidden style="margin-top:10px">✅ Trio completo! Após a compra, envie os <strong>3 nomes escolhidos</strong> para <a href="mailto:almeidaenfop@gmail.com" style="color:#e8c873;font-weight:700">almeidaenfop@gmail.com</a> para receber seus aplicativos.</p></article>
-
-<article class="card">
-<div class="card-top"><img src="icon-camo.png" alt="Ícone do Guia de APH de Combate"><div><h3>Guia de APH de Combate</h3><span class="tag">Profissionais</span></div></div>
-<p class="desc">Guia de bolso TCCC para profissionais de saúde: MARCH, procedimentos e consulta rápida no atendimento ao trauma.</p>
-<div class="price-row"><span class="price">R$ 9,90</span></div>
-<div class="buttons">
-<a class="btn btn-buy" href="https://chk.eduzz.com/R9JXKJ8P0X">🛒 Comprar na Eduzz</a>
-<button type="button" class="btn btn-know" data-preview="aph">👀 Ver degustação</button>
+<a class="card" href="https://almeidaenfop-source.github.io/guia-aph-combate/"><img src="icon-camo.png" alt=""><div><h2>Guia de APH de Combate</h2><p>Guia de bolso TCCC para profissionais de saúde: MARCH, procedimentos e consulta rápida.</p><span class="tag">Profissionais</span></div></a>
+<a class="card" href="https://almeidaenfop-source.github.io/guia-stop-the-bleed/"><img src="icon-red.png" alt=""><div><h2>Stop the Bleed para Leigos</h2><p>Controle de hemorragia para público leigo: ABC, pressão, preenchimento e torniquete, com quiz e modo operacional.</p><span class="tag">Leigos</span></div></a>
+<a class="card" href="https://almeidaenfop-source.github.io/guia-emergencia-radiologica/"><img src="icon-yellow.png" alt=""><div><h2>Guia de Emergência Radiológica</h2><p>Atendimento à vítima radioacidentada: fase educacional e fase operacional com tabelas interativas.</p><span class="tag">Profissionais</span></div></a>
+<a class="card" href="https://almeidaenfop-source.github.io/guia-pets/"><img src="icon-green.png" alt=""><div><h2>Primeiros Socorros para Pets</h2><p>Cães e gatos nos primeiros minutos: operacional, educacional, kits e quiz. Não substitui o veterinário.</p><span class="tag">Tutores</span></div></a>
 </div>
-</article>
-
-<article class="card">
-<div class="card-top"><img src="icon-red.png" alt="Ícone do Stop the Bleed para Leigos"><div><h3>Stop the Bleed para Leigos</h3><span class="tag">Leigos</span></div></div>
-<p class="desc">Controle de hemorragia para público leigo: ABC, pressão, preenchimento e torniquete, com quiz e modo operacional.</p>
-<div class="price-row"><span class="price">R$ 9,90</span></div>
-<div class="buttons">
-<a class="btn btn-buy" href="https://chk.eduzz.com/l5gq4dly">🛒 Comprar na Eduzz</a>
-<button type="button" class="btn btn-know" data-preview="stb">👀 Ver degustação</button>
-</div>
-</article>
-
-<article class="card">
-<div class="card-top"><img src="icon-yellow.png" alt="Ícone do Guia de Emergência Radiológica"><div><h3>Guia de Emergência Radiológica</h3><span class="tag">Profissionais</span></div></div>
-<p class="desc">Atendimento à vítima radioacidentada: fase educacional e fase operacional com tabelas interativas.</p>
-<div class="price-row"><span class="price">R$ 9,90</span></div>
-<div class="buttons">
-<a class="btn btn-buy" href="https://chk.eduzz.com/E0DKQKGY91">🛒 Comprar na Eduzz</a>
-<button type="button" class="btn btn-know" data-preview="radio">👀 Ver degustação</button>
-</div>
-</article>
-
-<article class="card new">
-<span class="badge novo">🐾 NOVO</span>
-<div class="card-top"><div class="pet-icon" aria-hidden="true">🐾</div><div><h3>Guia de Primeiros Socorros para Pets</h3><span class="tag">Proprietários</span></div></div>
-<p class="desc">Primeiros socorros para cães e gatos: o que fazer nas emergências mais comuns até chegar ao veterinário.</p>
-<div class="price-row"><span class="price">R$ 19,90</span></div>
-<div class="buttons">
-<a class="btn btn-buy" href="https://chk.eduzz.com/KW8Z8ZXR01">🛒 Comprar na Eduzz</a>
-<button type="button" class="btn btn-know" data-preview="pets">👀 Ver degustação</button>
-</div>
-</article>
-</div>
-
-<div class="grid" style="margin-top:16px"><article class="card new"><span class="badge novo">🧗 NOVO</span><div class="card-top"><div class="pet-icon" aria-hidden="true">🧗</div><div><h3>Guia NR-35 Trabalho em Altura</h3><span class="tag">Segurança do trabalho</span></div></div><p class="desc">Trabalho em altura com segurança: análise de risco, EPIs, ancoragem, procedimentos e resgate conforme a NR-35.</p><div class="price-row"><span class="price">R$ 9,90</span></div><div class="buttons"><a class="btn btn-buy" href="https://chk.eduzz.com/39YN2X7QWO">🛒 Comprar na Eduzz</a><button type="button" class="btn btn-know" data-preview="nr35">👀 Ver degustação</button></div></article><article class="card new"><span class="badge novo">⚓ NOVO</span><div class="card-top"><div class="pet-icon" aria-hidden="true">⚓</div><div><h3>Guia NR-37 Plataformas de Petróleo</h3><span class="tag">Segurança offshore</span></div></div><p class="desc">Vida e trabalho em plataformas de petróleo: riscos, permissões, procedimentos, abandono e emergências conforme a NR-37.</p><div class="price-row"><span class="price">R$ 9,90</span></div><div class="buttons"><a class="btn btn-buy" href="https://chk.eduzz.com/ty5ab46c">🛒 Comprar na Eduzz</a><button type="button" class="btn btn-know" data-preview="nr37">👀 Ver degustação</button></div></article><article class="card new"><span class="badge novo">🏫 NOVO</span><div class="card-top"><div class="pet-icon" aria-hidden="true">🏫</div><div><h3>Lei Lucas Pais e Professores</h3><span class="tag">Primeiros socorros na escola</span></div></div><p class="desc">Primeiros socorros para pais e professores: engasgo, RCP, DEA, convulsões e emergências com crianças conforme a Lei Lucas.</p><div class="price-row"><span class="price">R$ 9,90</span></div><div class="buttons"><a class="btn btn-buy" href="https://chk.eduzz.com/VWGNXOPP07">🛒 Comprar na Eduzz</a><button type="button" class="btn btn-know" data-preview="leiLucas">👀 Ver degustação</button></div></article><article class="card new"><span class="badge novo">👵 NOVO</span><div class="card-top"><div class="pet-icon" aria-hidden="true">👵</div><div><h3>Manual do Cuidador de Idosos</h3><span class="tag">Cuidado com idosos</span></div></div><p class="desc">Cuidado diário com idosos: rotina, higiene, alimentação, mobilidade, prevenção de quedas, medicamentos e emergências.</p><div class="price-row"><span class="price">R$ 9,90</span></div><div class="buttons"><a class="btn btn-buy" href="https://chk.eduzz.com/69K12O5VWO">🛒 Comprar na Eduzz</a><button type="button" class="btn btn-know" data-preview="cuidador">👀 Ver degustação</button></div></article></div><div class="grid" style="margin-top:16px"><article class="card new"><span class="badge novo">💉 NOVO</span><div class="card-top"><div class="pet-icon" aria-hidden="true">💉</div><div><h3>Guia de Diluição de Medicamentos para Enfermagem</h3><span class="tag">Enfermagem</span></div></div><p class="desc">154 medicamentos com diluição em SF, SG e Ringer, velocidade de infusão e reações: UTI, Emergência, Parada e Pediatria.</p><div class="price-row"><span class="price">R$ 9,90</span></div><div class="buttons"><a class="btn btn-buy" href="https://chk.eduzz.com/G96RQYXAW1">🛒 Comprar na Eduzz</a><button type="button" class="btn btn-know" data-preview="diluicao">👀 Ver degustação</button></div></article></div><section class="how">
-<h2>Como funciona</h2>
-<ol>
-<li>Escolha o aplicativo ou o pacote completo.</li>
-<li>Finalize a compra com segurança na Eduzz.</li>
-<li>Acesse o guia no celular e adicione à tela inicial para usar como app.</li>
-</ol>
-</section>
-
-<footer>
-🔒 Compra segura processada pela Eduzz.<br>
-Suporte: <a href="mailto:almeidaenfop@gmail.com">almeidaenfop@gmail.com</a><br>
-@almeida_instrutoraph<br>
-Conteúdo educacional — não substitui treinamento nem protocolo institucional.
-</footer>
-</div>
-
-<div class="modal-backdrop" id="previewBackdrop" role="dialog" aria-modal="true" aria-labelledby="previewTitle">
-<div class="modal">
-<button type="button" class="close" id="previewClose" aria-label="Fechar degustação">✕</button>
-<div class="modal-head"><span id="previewIcon"></span><div><h2 id="previewTitle"></h2><span class="price" id="previewPrice"></span></div></div>
-<h3>📋 O que o guia contém</h3>
-<ul id="previewIndex"></ul>
-<h3>👀 Amostra — primeiros passos</h3>
-<div class="sample"><ol id="previewSample"></ol></div>
-<h3>🔒 Conteúdo completo</h3>
-<ul class="locked" id="previewLocked"></ul>
-<p class="unlock">🔒 Conteúdo completo liberado após a compra na Eduzz</p>
-<a class="btn btn-buy" id="previewBuy" href="#">🛒 Comprar na Eduzz</a>
-</div>
-</div>
-
-<script>
-const previews={
- pacote:{title:"Pacote Instrutor Almeida",price:"R$ 25,00",icon:'<img src="icon-512.png" alt="Brasão Instrutor Almeida">',buy:"https://chk.eduzz.com/R9JXKX280X",index:["Guia de APH de Combate (TCCC / MARCH)","Stop the Bleed para Leigos (ABC do sangramento)","Guia de Emergência Radiológica"],sample:["Abra o aplicativo do tema da emergência.","Use o modo operacional para ir direto ao passo a passo.","Consulte as tabelas e checklists durante o atendimento."],locked:["Os 3 aplicativos completos","Todos os procedimentos passo a passo","Tabelas, quiz e modo operacional"]},
- aph:{title:"Guia de APH de Combate",price:"R$ 9,90",icon:'<img src="icon-camo.png" alt="Ícone do Guia de APH de Combate">',buy:"https://chk.eduzz.com/R9JXKJ8P0X",index:["Fases do atendimento TCCC","Algoritmo MARCH","Procedimentos de trauma","Consulta rápida de bolso"],sample:["Garanta a segurança da cena antes de abordar.","Identifique a ameaça imediata à vida.","Siga a sequência MARCH do guia, na ordem."],locked:["MARCH completo, letra por letra","Procedimentos detalhados","Checklists operacionais"]},
- stb:{title:"Stop the Bleed para Leigos",price:"R$ 9,90",icon:'<img src="icon-red.png" alt="Ícone do Stop the Bleed para Leigos">',buy:"https://chk.eduzz.com/l5gq4dly",index:["ABC do controle de hemorragia","Pressão direta","Preenchimento de feridas","Torniquete","Quiz de fixação"],sample:["Chame ajuda e peça para ligarem para a emergência.","Localize de onde vem o sangramento.","Inicie o ABC do guia sem perder tempo."],locked:["Passo a passo de cada técnica","Modo operacional guiado","Quiz completo"]},
- radio:{title:"Guia de Emergência Radiológica",price:"R$ 9,90",icon:'<img src="icon-yellow.png" alt="Ícone do Guia de Emergência Radiológica">',buy:"https://chk.eduzz.com/E0DKQKGY91",index:["Fase educacional","Fase operacional","Vítima radioacidentada","Tabelas interativas"],sample:["Reconheça o cenário e proteja a equipe.","Separe contaminação de irradiação.","Siga o fluxo operacional do guia."],locked:["Fluxo operacional completo","Tabelas interativas","Condutas por tipo de exposição"]},
- pets:{title:"Guia de Primeiros Socorros para Pets",price:"R$ 19,90",icon:'<div class="pet-icon" aria-hidden="true">🐾</div>',buy:"https://chk.eduzz.com/KW8Z8ZXR01",index:["Engasgo e RCP","Hemorragia e fraturas","Intoxicação e queimaduras","Convulsão, picadas e hipotermia","Kits de emergência e referências"],sample:["Mantenha a calma e garanta a sua segurança.","Observe respiração e consciência do pet.","Prepare o transporte ao veterinário enquanto age."],locked:["Manobras completas de cada emergência","Abas Operacional, Educacional, Kits e Referências","Checklists para cães e gatos"]}
-};
-previews.nr35={title:"Guia NR-35 Trabalho em Altura",price:"R$ 9,90",icon:'<div class="pet-icon" aria-hidden="true">🧗</div>',buy:"https://chk.eduzz.com/39YN2X7QWO",index:["Introdução à NR-35 e responsabilidades","Análise de risco e permissão de trabalho","EPIs e sistemas de proteção contra quedas","Ancoragem, linhas de vida e inspeção","Procedimentos de trabalho em altura","Resgate e emergências"],sample:["Confirme a análise de risco e a permissão de trabalho","Inspecione cinto, talabarte e ponto de ancoragem","Sem ancoragem confiável, não inicie a tarefa"],locked:["🔒 Procedimentos completos passo a passo","🔒 Checklists de inspeção e permissão","🔒 Plano de resgate e simulados"]};previews.nr37={title:"Guia NR-37 Plataformas de Petróleo",price:"R$ 9,90",icon:'<div class="pet-icon" aria-hidden="true">⚓</div>',buy:"https://chk.eduzz.com/ty5ab46c",index:["Introdução à NR-37 e vida a bordo","Riscos em plataformas de petróleo","Permissões de trabalho e EPIs","Treinamentos e procedimentos","Abandono e embarcações de resgate","Emergências offshore"],sample:["Conheça rotas de fuga e ponto de encontro","Identifique alarmes e sua função em emergência","Antes de qualquer tarefa, confirme a permissão"],locked:["🔒 Procedimentos completos a bordo","🔒 Checklists de permissão e abandono","🔒 Simulados e emergências offshore"]};previews.leiLucas={title:"Lei Lucas Pais e Professores",price:"R$ 9,90",icon:'<div class="pet-icon" aria-hidden="true">🏫</div>',buy:"https://chk.eduzz.com/VWGNXOPP07",index:["A Lei Lucas e a escola preparada","Engasgo em bebês e crianças","Parada cardiorrespiratória e DEA","Convulsões e desmaios","Quedas, cortes e sangramentos","Quando e como acionar o socorro"],sample:["Se a criança tosse com força, incentive a tosse e observe","Se não respira ou não fala, inicie as manobras da idade","Acione o socorro e siga até a ajuda chegar"],locked:["🔒 Manobras completas por idade","🔒 RCP, DEA e simulados escolares","🔒 Protocolos para a equipe da escola"]};previews.cuidador={title:"Manual do Cuidador de Idosos",price:"R$ 9,90",icon:'<div class="pet-icon" aria-hidden="true">👵</div>',buy:"https://chk.eduzz.com/69K12O5VWO",index:["O papel do cuidador e a rotina","Higiene, alimentação e hidratação","Mobilidade e prevenção de quedas","Medicamentos e sinais vitais","Memória, humor e convivência","Emergências e quando procurar ajuda"],sample:["Mantenha caminhos livres e boa iluminação","Use calçados firmes e apoios no banheiro","Levante o idoso em etapas, observando tontura"],locked:["🔒 Rotinas e checklists diários completos","🔒 Mobilidade e medicamentos em detalhes","🔒 Sinais de alerta e emergências"]};previews.diluicao={title:"Guia de Diluição de Medicamentos para Enfermagem",price:"R$ 9,90",icon:'<div class="pet-icon" aria-hidden="true">💉</div>',buy:"https://chk.eduzz.com/G96RQYXAW1",index:["154 medicamentos organizados por área","UTI, Emergência, Parada e Pediatria","Diluentes: SF, SG e Ringer","Velocidade de infusão e vias de administração","Reações adversas e cuidados de enfermagem","Consulta rápida direto no celular"],sample:["Confira o medicamento, a apresentação e a prescrição","Escolha o diluente compatível: SF, SG ou Ringer","Respeite volume final e velocidade de infusão","Observe reações durante e após a administração"],locked:["🔒 Os 154 medicamentos completos","🔒 Diluições, velocidades e reações em detalhes","🔒 Áreas UTI, Emergência, Parada e Pediatria completas"]};(function(){var boxes=[].slice.call(document.querySelectorAll('input[name="trio"]'));var count=document.getElementById('trioCount');var resumo=document.getElementById('trioResumo');var buy=document.getElementById('trioBuy');var inst=document.getElementById('trioInstrucao');function upd(){var sel=boxes.filter(function(b){return b.checked});boxes.forEach(function(b){b.disabled=!b.checked&&sel.length>=3});count.innerHTML='<strong>'+sel.length+'/3 escolhidos</strong>'+(sel.length===3?' — trio completo!':' — selecione '+(3-sel.length)+' aplicativo(s) para liberar a compra.');if(sel.length===3){resumo.hidden=false;resumo.innerHTML='Seu trio: <strong>'+sel.map(function(b){return b.value}).join(' + ')+'</strong> — R$ 25,00';inst.hidden=false;buy.style.opacity='1';buy.style.pointerEvents='auto';buy.removeAttribute('aria-disabled')}else{resumo.hidden=sel.length===0;resumo.textContent=sel.length?('Escolhidos até agora: '+sel.map(function(b){return b.value}).join(' + ')):'';inst.hidden=true;buy.style.opacity='.45';buy.style.pointerEvents='none';buy.setAttribute('aria-disabled','true')}}boxes.forEach(function(b){b.addEventListener('change',upd)});upd()})();const backdrop=document.getElementById('previewBackdrop');
-previews.pets.index.push("Anexo: animal de rua — resgate e primeiros cuidados","Emergência PET no RJ — aba com contatos e orientações");previews.pets.locked.push("🔒 Anexo completo do animal de rua e aba Emergência PET no RJ");function fillList(id,items){document.getElementById(id).innerHTML=items.map(i=>'<li>'+i+'</li>').join('')}
-function openPreview(key){const p=previews[key];if(!p)return;document.getElementById('previewTitle').textContent=p.title;document.getElementById('previewPrice').textContent=p.price;document.getElementById('previewIcon').innerHTML=p.icon;document.getElementById('previewBuy').href=p.buy;fillList('previewIndex',p.index);fillList('previewSample',p.sample);fillList('previewLocked',p.locked.map(i=>'🔒 '+i));backdrop.classList.add('open');document.body.style.overflow='hidden'}
-function closePreview(){backdrop.classList.remove('open');document.body.style.overflow=''}
-document.querySelectorAll('[data-preview]').forEach(b=>b.addEventListener('click',()=>openPreview(b.dataset.preview)));
-document.getElementById('previewClose').addEventListener('click',closePreview);
-backdrop.addEventListener('click',e=>{if(e.target===backdrop)closePreview()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closePreview()});
-</script>
-</body>
-</html>
+<footer>Conteúdo educacional — não substitui treinamento nem protocolo institucional.<br>@almeida_instrutoraph · almeidaenfop@gmail.com</footer>
+</body></html>
