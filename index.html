@@ -1,26 +1,151 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aplicativos — Instrutor Almeida</title><meta name="theme-color" content="#0b0f14"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="manifest.webmanifest"><style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b0f14;color:#f2ead8;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:32px 18px}
-img.crest{width:132px;height:132px;border-radius:28px;box-shadow:0 10px 34px rgba(0,0,0,.55)}
-h1{margin:18px 0 4px;font-size:1.7rem;color:#e8c873;text-align:center}
-p.sub{margin:0 0 28px;color:#cbbf9f;text-align:center}
-.grid{width:100%;max-width:560px;display:grid;gap:14px}
-a.card{display:flex;gap:16px;align-items:center;text-decoration:none;color:inherit;background:#151c26;border:1px solid #2a3648;border-radius:18px;padding:18px 20px}
-a.card:active,a.card:hover{border-color:#e8c873}
-a.card h2{margin:0 0 6px;font-size:1.15rem;color:#fff}
-a.card p{margin:0;color:#c9d2de;line-height:1.45}
-.tag{display:inline-block;margin-top:10px;font-size:.8rem;color:#0b0f14;background:#e8c873;border-radius:999px;padding:3px 10px;font-weight:700}
-footer{margin-top:30px;color:#8fa0b3;font-size:.9rem;text-align:center;line-height:1.6}
-footer a{color:#e8c873}
-a.card img{width:76px;height:76px;border-radius:18px;flex:none}
-</style></head><body>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loja Instrutor Almeida — Aplicativos de Primeiros Socorros</title>
+<meta name="description" content="Aplicativos de primeiros socorros do Instrutor Almeida: APH de Combate, Stop the Bleed, Emergência Radiológica e Primeiros Socorros para Pets. Compra segura pela Eduzz.">
+<meta name="theme-color" content="#0b0f14">
+<meta property="og:title" content="Loja Instrutor Almeida">
+<meta property="og:description" content="Aplicativos de primeiros socorros para profissionais, leigos e tutores de pets.">
+<meta property="og:image" content="https://almeidaenfop-source.github.io/instrutor-almeida/icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 50% -80px,#1d2f4d 0,#0b1220 55%,#070b12 100%);color:#f2ead8;min-height:100vh;padding:28px 16px 40px}
+.wrap{max-width:620px;margin:0 auto}
+header{text-align:center;padding:6px 4px 4px}
+img.crest{width:128px;height:128px;border-radius:28px;box-shadow:0 14px 40px rgba(0,0,0,.6);border:1px solid #2a3a55}
+.eyebrow{margin:16px 0 6px;letter-spacing:.22em;font-size:.78rem;font-weight:800;color:#e8c873;text-transform:uppercase}
+h1{margin:0;font-size:2.15rem;line-height:1.1;color:#fff}
+.lead{margin:12px auto 0;max-width:520px;font-size:1.12rem;line-height:1.55;color:#d7dee9}
+.lead strong{color:#e8c873}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px 0 4px}
+.chip{font-size:.86rem;font-weight:700;color:#cfe0f5;background:#12203a;border:1px solid #27406b;border-radius:999px;padding:7px 12px}
+.cta{display:block;margin:20px auto 6px;max-width:520px;text-align:center;text-decoration:none;font-size:1.18rem;font-weight:900;color:#fff;background:linear-gradient(180deg,#d8232a,#a31219);border:1px solid #ff5a5f;border-radius:16px;padding:17px 18px;box-shadow:0 12px 30px rgba(216,35,42,.35)}
+.cta:active{transform:scale(.99)}
+.secure{margin:10px 0 0;font-size:.92rem;color:#9fb2c8}
+h2.section{margin:34px 2px 6px;font-size:1.45rem;color:#fff}
+p.section-sub{margin:0 2px 16px;color:#aebdd0;line-height:1.5}
+.grid{display:grid;gap:16px}
+.card{position:relative;background:linear-gradient(180deg,#16233a,#101a2c);border:1px solid #2a3a55;border-radius:22px;padding:20px;box-shadow:0 12px 32px rgba(0,0,0,.35)}
+.card.featured{border:2px solid #e8c873;background:linear-gradient(180deg,#1d2a44,#121c30);box-shadow:0 16px 40px rgba(232,200,115,.14)}
+.card.new{border-color:#2e7d5b}
+.badge{position:absolute;top:-13px;right:16px;font-size:.78rem;font-weight:900;letter-spacing:.06em;color:#14100a;background:#e8c873;border-radius:999px;padding:6px 12px;box-shadow:0 6px 16px rgba(0,0,0,.4)}
+.badge.novo{color:#fff;background:#1d9d68}
+.card-top{display:flex;gap:16px;align-items:center}
+.card-top img,.pet-icon{width:82px;height:82px;border-radius:20px;flex:none;object-fit:cover;border:1px solid #2a3a55}
+.pet-icon{display:flex;align-items:center;justify-content:center;font-size:44px;background:#1f2a3a}
+.card h3{margin:0 0 6px;font-size:1.32rem;line-height:1.2;color:#fff}
+.tag{display:inline-block;font-size:.8rem;font-weight:800;color:#0b0f14;background:#e8c873;border-radius:999px;padding:4px 10px}
+.card p.desc{margin:14px 0 0;font-size:1.04rem;line-height:1.55;color:#c9d2de}
+.includes{margin:12px 0 0;padding:0;list-style:none;color:#dbe6f4;line-height:1.65;font-size:1rem}
+.price-row{display:flex;align-items:baseline;gap:10px;margin:16px 0 4px}
+.price{font-size:2rem;font-weight:900;color:#fff}
+.old{color:#8fa0b3;text-decoration:line-through;font-size:1.05rem}
+.price-note{margin:0;color:#9fb2c8;font-size:.92rem}
+.buttons{display:grid;gap:10px;margin-top:16px}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:900;border-radius:14px;padding:16px 14px;font-size:1.08rem}
+.btn-buy{color:#fff;background:linear-gradient(180deg,#d8232a,#a31219);border:1px solid #ff5a5f;box-shadow:0 10px 24px rgba(216,35,42,.3)}
+.btn-know{color:#eaf1fb;background:#0d1729;border:1.5px solid #3c5a8a}
+.btn:active{transform:scale(.99)}
+.how{margin-top:30px;background:#101a2c;border:1px solid #2a3a55;border-radius:22px;padding:20px}
+.how h2{margin:0 0 12px;font-size:1.3rem;color:#fff}
+.how ol{margin:0;padding-left:22px;line-height:1.7;color:#d7dee9;font-size:1.02rem}
+footer{margin-top:32px;text-align:center;color:#8fa0b3;font-size:.94rem;line-height:1.7}
+footer a{color:#e8c873;text-decoration:none;font-weight:700}
+@media(min-width:560px){.buttons{grid-template-columns:1.15fr 1fr}h1{font-size:2.5rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
 <img class="crest" src="icon-512.png" alt="Brasão Instrutor Almeida">
+<p class="eyebrow">Loja oficial</p>
 <h1>Instrutor Almeida</h1>
-<p class="sub">Aplicativos educacionais de APH e saúde operacional.<br>Toque em um aplicativo para abrir. Adicione à tela inicial para usar como app.</p>
+<p class="lead">Aplicativos de <strong>primeiros socorros</strong> para profissionais de saúde, leigos e tutores de pets — consulta rápida, direto no celular, quando cada minuto conta.</p>
+<div class="chips"><span class="chip">📱 Funciona no celular</span><span class="chip">⚡ Acesso imediato</span><span class="chip">🔒 Compra segura pela Eduzz</span></div>
+<a class="cta" href="#pacote">🛒 Ver o pacote completo — R$ 25,00</a>
+<p class="secure">Pagamento processado com segurança pela Eduzz.</p>
+</header>
+
+<h2 class="section">Escolha seu aplicativo</h2>
+<p class="section-sub">Toque em <strong>Comprar na Eduzz</strong> para garantir o seu, ou em <strong>Conhecer o aplicativo</strong> para ver o guia antes.</p>
 <div class="grid">
-<a class="card" href="https://almeidaenfop-source.github.io/guia-aph-combate/"><img src="icon-camo.png" alt=""><div><h2>Guia de APH de Combate</h2><p>Guia de bolso TCCC para profissionais de saúde: MARCH, procedimentos e consulta rápida.</p><span class="tag">Profissionais</span></div></a>
-<a class="card" href="https://almeidaenfop-source.github.io/guia-stop-the-bleed/"><img src="icon-red.png" alt=""><div><h2>Stop the Bleed para Leigos</h2><p>Controle de hemorragia para público leigo: ABC, pressão, preenchimento e torniquete, com quiz e modo operacional.</p><span class="tag">Leigos</span></div></a>
-<a class="card" href="https://almeidaenfop-source.github.io/guia-emergencia-radiologica/"><img src="icon-yellow.png" alt=""><div><h2>Guia de Emergência Radiológica</h2><p>Atendimento à vítima radioacidentada: fase educacional e fase operacional com tabelas interativas.</p><span class="tag">Profissionais</span></div></a>
-<a class="card" href="https://almeidaenfop-source.github.io/guia-primeiros-socorros-pets/"><div style="width:76px;height:76px;border-radius:18px;flex:none;display:flex;align-items:center;justify-content:center;font-size:42px;background:#1f2a3a">🐾</div><div><h2>Guia de Primeiros Socorros para Pets</h2><p>Primeiros socorros para cães e gatos: o que fazer nas emergências mais comuns até chegar ao veterinário.</p><span class="tag">Proprietários</span></div></a>
+
+<article class="card featured" id="pacote">
+<span class="badge">⭐ MELHOR VALOR</span>
+<div class="card-top"><img src="icon-512.png" alt="Brasão Instrutor Almeida"><div><h3>Pacote Instrutor Almeida</h3><span class="tag">Os 3 aplicativos</span></div></div>
+<p class="desc">Os três aplicativos da série em um só pacote, por menos do que comprar separados:</p>
+<ul class="includes"><li>✅ Guia de APH de Combate</li><li>✅ Stop the Bleed para Leigos</li><li>✅ Guia de Emergência Radiológica</li></ul>
+<div class="price-row"><span class="price">R$ 25,00</span><span class="old">R$ 29,70</span></div>
+<p class="price-note">Economize comprando o pacote completo.</p>
+<div class="buttons">
+<a class="btn btn-buy" href="https://chk.eduzz.com/R9JXKX280X">🛒 Comprar na Eduzz</a>
+<a class="btn btn-know" href="https://almeidaenfop-source.github.io/instrutor-almeida/">👀 Conhecer o aplicativo</a>
 </div>
-<footer>Conteúdo educacional — não substitui treinamento nem protocolo institucional.<br>@almeida_instrutoraph · almeidaenfop@gmail.com</footer>
-</body></html>
+</article>
+
+<article class="card">
+<div class="card-top"><img src="icon-camo.png" alt="Ícone do Guia de APH de Combate"><div><h3>Guia de APH de Combate</h3><span class="tag">Profissionais</span></div></div>
+<p class="desc">Guia de bolso TCCC para profissionais de saúde: MARCH, procedimentos e consulta rápida no atendimento ao trauma.</p>
+<div class="price-row"><span class="price">R$ 9,90</span></div>
+<div class="buttons">
+<a class="btn btn-buy" href="https://chk.eduzz.com/R9JXKJ8P0X">🛒 Comprar na Eduzz</a>
+<a class="btn btn-know" href="https://almeidaenfop-source.github.io/guia-aph-combate/">👀 Conhecer o aplicativo</a>
+</div>
+</article>
+
+<article class="card">
+<div class="card-top"><img src="icon-red.png" alt="Ícone do Stop the Bleed para Leigos"><div><h3>Stop the Bleed para Leigos</h3><span class="tag">Leigos</span></div></div>
+<p class="desc">Controle de hemorragia para público leigo: ABC, pressão, preenchimento e torniquete, com quiz e modo operacional.</p>
+<div class="price-row"><span class="price">R$ 9,90</span></div>
+<div class="buttons">
+<a class="btn btn-buy" href="https://chk.eduzz.com/Q9N2R23PO1">🛒 Comprar na Eduzz</a>
+<a class="btn btn-know" href="https://almeidaenfop-source.github.io/guia-stop-the-bleed/">👀 Conhecer o aplicativo</a>
+</div>
+</article>
+
+<article class="card">
+<div class="card-top"><img src="icon-yellow.png" alt="Ícone do Guia de Emergência Radiológica"><div><h3>Guia de Emergência Radiológica</h3><span class="tag">Profissionais</span></div></div>
+<p class="desc">Atendimento à vítima radioacidentada: fase educacional e fase operacional com tabelas interativas.</p>
+<div class="price-row"><span class="price">R$ 9,90</span></div>
+<div class="buttons">
+<a class="btn btn-buy" href="https://chk.eduzz.com/E0DKQKGY91">🛒 Comprar na Eduzz</a>
+<a class="btn btn-know" href="https://almeidaenfop-source.github.io/guia-emergencia-radiologica/">👀 Conhecer o aplicativo</a>
+</div>
+</article>
+
+<article class="card new">
+<span class="badge novo">🐾 NOVO</span>
+<div class="card-top"><div class="pet-icon" aria-hidden="true">🐾</div><div><h3>Guia de Primeiros Socorros para Pets</h3><span class="tag">Proprietários</span></div></div>
+<p class="desc">Primeiros socorros para cães e gatos: o que fazer nas emergências mais comuns até chegar ao veterinário.</p>
+<div class="price-row"><span class="price">R$ 9,90</span></div>
+<div class="buttons">
+<a class="btn btn-buy" href="https://chk.eduzz.com/KW8Z8ZXR01">🛒 Comprar na Eduzz</a>
+<a class="btn btn-know" href="https://almeidaenfop-source.github.io/guia-primeiros-socorros-pets/">👀 Conhecer o aplicativo</a>
+</div>
+</article>
+</div>
+
+<section class="how">
+<h2>Como funciona</h2>
+<ol>
+<li>Escolha o aplicativo ou o pacote completo.</li>
+<li>Finalize a compra com segurança na Eduzz.</li>
+<li>Acesse o guia no celular e adicione à tela inicial para usar como app.</li>
+</ol>
+</section>
+
+<footer>
+🔒 Compra segura processada pela Eduzz.<br>
+Suporte: <a href="mailto:almeidaenfop@gmail.com">almeidaenfop@gmail.com</a><br>
+@almeida_instrutoraph<br>
+Conteúdo educacional — não substitui treinamento nem protocolo institucional.
+</footer>
+</div>
+</body>
+</html>
